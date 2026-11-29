@@ -1,0 +1,10 @@
+cpu=13th Gen Intel(R) Core(TM) i7-1370P
+hardware_threads=20
+memory_mib=15825
+kernel=6.18.58.1-microsoft-standard-WSL2
+compiler=g++ 14.2.0
+duckdb=v2.0.1
+libpq=160016
+loadavg_at_start=1.84 3.25 2.77 1/360 197863
+cache_state=warm: warmups discarded; OS and PostgreSQL caches never dropped
+network=Unix sockets on one machine; link delay is SIMULATED (low 0.5 ms + 5 ms/MiB; high 20 ms + 100 ms/MiB)
