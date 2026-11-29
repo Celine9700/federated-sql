@@ -1,0 +1,4 @@
+source_id,trade_id,venue,traded_at,instrument_id,value_cents,fee_cents
+0,1,East,2026-11-01T00:00:00Z,AAA,10000,100
+0,2,East,2026-11-30T00:00:00Z,AAA,90000,180
+0,3,East,2026-11-15T00:00:00Z,BBB,10000,700

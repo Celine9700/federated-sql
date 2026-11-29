@@ -1,0 +1,3 @@
+source_id,trade_id,venue,traded_at,instrument_id,value_cents,fee_cents
+1,1,West,2026-11-15T00:00:00Z,AAA,10000,40
+1,2,West,2026-12-01T00:00:00Z,AAA,10000,10

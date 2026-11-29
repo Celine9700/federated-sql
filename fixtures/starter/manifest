@@ -1,0 +1,13 @@
+# Synthetic dataset. Immutable once frozen.
+name=starter
+schema_version=1
+duckdb_version=v2.0.1
+currency=USD
+start_utc=2026-11-01T00:00:00Z
+end_utc=2026-12-01T00:00:00Z
+rows0=3
+sha256_source0=7f94101386aae2a9db2627bcd5d7364361c50f5a84412cc85b96aff0243c5d55
+rows1=2
+sha256_source1=3b7e9042df75c86cc62d71459e3015508509dc7464f8db3640c8a62ab986d378
+sha256_catalog_csv=23beef744097485dbc618b1c8e05957e1fb8e4ed4250ad93c104342330e33347
+sha256_catalog_parquet=a5db2411a07a17fb2f4b226e4b2f2f380eb2e8542f5b74f73f5372e2a645a579

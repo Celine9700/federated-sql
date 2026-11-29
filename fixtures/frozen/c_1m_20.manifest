@@ -1,0 +1,19 @@
+# Synthetic dataset. Immutable once frozen.
+name=c_1m_20
+schema_version=1
+duckdb_version=v2.0.1
+currency=USD
+start_utc=2026-11-01T00:00:00Z
+end_utc=2026-12-01T00:00:00Z
+seed=104
+trades=1000000
+selectivity_pct=20
+skew=uniform
+shape=steady
+instruments=20000
+rows0=500000
+sha256_source0=0d90e2d89f249ff6a4617d49a347497b1e1ca22b549e35b5f40001c922295542
+rows1=500000
+sha256_source1=2ff5dd79978310378e9f331fa2e55be9b1d4864740b927d615e5309a4832f9ca
+sha256_catalog_csv=13e60764b7d5ddb686c2520caa5208f8fdaa181e46bd615cc073d474abbe9336
+sha256_catalog_parquet=5c55d06f10d2cf6d4e9c300c1dfac7520a3f428588c062ebf3658972d8c26cea

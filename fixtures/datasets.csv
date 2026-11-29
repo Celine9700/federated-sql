@@ -1,0 +1,16 @@
+name,role,trades,selectivity_pct,skew,shape,seed,instruments
+c_100k_01,calibration,100000,1,uniform,steady,101,20000
+c_100k_20,calibration,100000,20,uniform,steady,102,20000
+c_100k_90,calibration,100000,90,uniform,steady,103,20000
+c_1m_20,calibration,1000000,20,uniform,steady,104,20000
+c_1m_90,calibration,1000000,90,uniform,steady,105,20000
+h_100k_20,heldout,100000,20,uniform,steady,901,20000
+h_100k_01,heldout,100000,1,uniform,steady,902,20000
+h_100k_90,heldout,100000,90,uniform,steady,903,20000
+h_100k_20_skew,heldout,100000,20,skewed,steady,904,20000
+h_100k_20_density,heldout,100000,20,uniform,density,905,20000
+h_100k_20_selrev,heldout,100000,20,uniform,selectivity,906,20000
+h_1m_20,heldout,1000000,20,uniform,steady,907,20000
+h_100k_90_density,heldout,100000,90,uniform,density,908,20000
+h_1m_90_skew,heldout,1000000,90,skewed,steady,909,20000
+h_1m_90_skew_density,heldout,1000000,90,skewed,density,910,20000

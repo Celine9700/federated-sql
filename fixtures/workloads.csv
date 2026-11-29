@@ -1,0 +1,14 @@
+workload,dataset,family,delay
+base,h_100k_20,c_100k_20,low
+sel-1pct,h_100k_01,c_100k_01,low
+sel-90pct,h_100k_90,c_100k_90,low
+skew,h_100k_20_skew,c_100k_20,low
+high-delay,h_100k_20,c_100k_20,high
+density-reversal,h_100k_20_density,c_100k_20,low
+selectivity-reversal,h_100k_20_selrev,c_100k_20,low
+1m,h_1m_20,c_1m_20,low
+90pct-high-reversal,h_100k_90_density,c_100k_90,high
+90pct-high-control,h_100k_90,c_100k_90,high
+1m-90pct-skew-high-reversal,h_1m_90_skew_density,c_1m_90,high
+1m-90pct-skew-high-control,h_1m_90_skew,c_1m_90,high
+stale-stats-reversal,h_1m_90_skew_density,c_100k_90,high
