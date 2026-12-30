@@ -93,3 +93,8 @@ All 780 runs equalled the reference.
 ## Prior work
 
 Mid-query re-optimization goes back to Kabra and DeWitt (1998), who re-plan at materialization points when statistics prove wrong. Progressive optimization by Markl and others (2004) adds validity ranges that trigger it, and eddies (Avnur and Hellerstein, 2000) reroute tuple by tuple. This project is closest to the first: the interval boundary is the materialization point, and finished intervals are never redone. The smoke result fits that work's premise that the gain comes from correcting bad estimates.
+
+## License
+
+The original code and documentation are licensed under [Apache 2.0](LICENSE).
+DuckDB and PostgreSQL's libpq are installed separately and retain their own licenses.
